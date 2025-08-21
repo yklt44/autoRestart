@@ -1,0 +1,13 @@
+name: autoRestart
+version: '1.0-SNAPSHOT'
+main: org.plugin.autoRestart.AutoRestart
+api-version: '1.21'
+authors: [ himwlwdsj ]
+
+commands:
+  autorestart:
+    description: restart
+    permissions:
+      restart:
+        description: restart
+        default: op
